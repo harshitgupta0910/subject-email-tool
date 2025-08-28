@@ -1,0 +1,363 @@
+.subject-analyzer {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.subject-analyzer h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ✅ Input fix */
+.subject-analyzer .input-section {
+  margin-bottom: 20px;
+}
+
+.subject-analyzer .input-section label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.subject-analyzer .input-section input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background-color: #ffffff;   /* Solid background (no transparency) */
+  color: #111827;              /* Dark text for readability */
+}
+
+.subject-analyzer .input-section input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background-color: #ffffff;   /* Keep solid white on focus */
+  color: #111827;
+}
+
+/* Metrics */
+.subject-analyzer .metrics {
+  margin-top: 20px;
+}
+
+.subject-analyzer .metric {
+  margin-bottom: 20px;
+}
+
+.subject-analyzer .metric-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.subject-analyzer .progress-bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.subject-analyzer .progress-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.progress-fill.good { background: #10b981; }      /* Green */
+.progress-fill.warning { background: #f59e0b; }  /* Orange */
+.progress-fill.poor { background: #ef4444; }     /* Red */
+.progress-fill.neutral { background: #9ca3af; }  /* Gray */
+
+.metric-message {
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+.metric-message.good { color: #059669; }
+.metric-message.warning { color: #d97706; }
+.metric-message.poor { color: #b91c1c; }
+.metric-message.neutral { color: #6b7280; }
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.metric-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.metric-value.good { color: #10b981; }
+.metric-value.warning { color: #f59e0b; }
+.metric-value.neutral { color: #6b7280; }
+
+/* Recommendations */
+.subject-analyzer .recommendations {
+  margin-top: 20px;
+}
+
+.subject-analyzer .recommendations h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.subject-analyzer .recommendations ul {
+  list-style: disc;
+  padding-left: 20px;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.input-section {
+  margin-bottom: 24px;
+}
+
+.input-section label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.input-section input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.input-section input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.metrics {
+  margin-bottom: 24px;
+}
+
+.metric {
+  margin-bottom: 20px;
+}
+
+.metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.metric-header span:first-child {
+  font-weight: 600;
+  color: #374151;
+}
+
+.status {
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.status.good {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status.poor {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status.neutral {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #f3f4f6;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.3s ease, background-color 0.3s ease;
+  border-radius: 4px;
+}
+
+.progress-fill.good {
+  background: #22c55e;
+}
+
+.progress-fill.warning {
+  background: #f59e0b;
+}
+
+.progress-fill.poor {
+  background: #ef4444;
+}
+
+.progress-fill.neutral {
+  background: #6b7280;
+}
+
+.metric-message {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.metric-message.good {
+  color: #166534;
+}
+
+.metric-message.warning {
+  color: #92400e;
+}
+
+.metric-message.poor {
+  color: #991b1b;
+}
+
+.metric-message.neutral {
+  color: #6b7280;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.metric-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.metric-label {
+  font-weight: 500;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.metric-value {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.metric-value.good {
+  color: #166534;
+}
+
+.metric-value.warning {
+  color: #92400e;
+}
+
+.metric-value.neutral {
+  color: #6b7280;
+}
+
+.recommendations {
+  margin-top: 24px;
+}
+
+.recommendations h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.recommendations ul {
+  list-style: none;
+  padding: 0;
+}
+
+.recommendations li {
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background: #f0f9ff;
+  border-left: 3px solid #3b82f6;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #1e40af;
+}
+
+.recommendations li:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .subject-analyzer {
+    padding: 18px;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .metric-item {
+    padding: 10px;
+  }
+  
+  .subject-analyzer h2 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .subject-analyzer {
+    padding: 16px;
+  }
+  
+  .input-section input {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}
